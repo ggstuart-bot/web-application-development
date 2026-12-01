@@ -10,14 +10,14 @@ An empty title, a title that is too short and a title that is too long will all 
 
 <!--more-->
 
-> You should have shelves that you can create and delete, with books that you can add and remove, from the previous unit.
+> You should have shelves that you can create and delete, with books that you can add and remove, from the [previous unit][previous unit].
 > If you have been experimenting, run `deno task db:reset` to get back to the seed data.
 > Before you start, make sure everything is committed to your git repository.
 
 ## Learning objectives
 
 Our users can change our data now.
-They can make shelves, delete them, and put books on them.
+They can make shelves, [delete them][delete them], and [put books on them][put books on them].
 But our server believes everything it is sent.
 When we added the [new shelf form][create shelf], we noticed that an empty title makes a shelf with no title at all.
 In this exercise we will fix that.
@@ -760,6 +760,9 @@ Without it, the request reaches the server, and our validator sends back the `40
 > If you tried any changes, undo them, and run `deno task db:reset`, so that your code and data match the starting point of the next exercise.
 
 [shelves]: http://localhost:8000/shelves
+[previous unit]: resource-middleware/
+[delete them]: resource-middleware/route-middleware/#delete-shelf
+[put books on them]: resource-middleware/adding-and-removing-books/
 [create shelf]: post-redirect-flash/form-that-posts/#create-shelf
 [post redirect get]: post-redirect-flash/form-that-posts/#post-redirect-get
 [wrong method]: post-redirect-flash/form-that-posts/#wrong-method
